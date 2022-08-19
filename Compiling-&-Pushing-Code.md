@@ -1,4 +1,7 @@
 -----COMPILING-----
+
 QWERTYUIOP
+
 ------PUSHING------
+
 QWERTYUIOP
